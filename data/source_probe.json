@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-07T22:51:46Z",
+  "generated_utc": "2026-12-15T06:38:10Z",
   "runner": "github-actions/ubuntu-latest",
   "results": [
     {
@@ -7,24 +7,26 @@
       "url": "https://broadbandmap.fcc.gov/nbm/map/api/published/filing",
       "status": 403,
       "error": "HTTPError 403",
-      "sample": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;broadbandmap&#46;fcc&#46;gov&#47;nbm&#47;map&#47;api&#47;published&#47;filing\" on this server.<P>\nReference&#32;&#35;18&#46;a9a03b17&#46;1796683905&#46;2723250e\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;a9a03b17&#46;1796683905&#46;2723250e</P",
-      "seconds": 0.21
+      "sample": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;broadbandmap&#46;fcc&#46;gov&#47;nbm&#47;map&#47;api&#47;published&#47;filing\" on this server.<P>\nReference&#32;&#35;18&#46;cf37cb17&#46;1797316679&#46;b7d79a7\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;cf37cb17&#46;1797316679&#46;b7d79a7</P>\n",
+      "seconds": 0.19
     },
     {
       "name": "fcc_bdc_asof",
       "url": "https://broadbandmap.fcc.gov/nbm/map/api/national_map_process/nbm_get_as_of_dates",
       "status": 403,
       "error": "HTTPError 403",
-      "sample": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;broadbandmap&#46;fcc&#46;gov&#47;nbm&#47;map&#47;api&#47;national&#95;map&#95;process&#47;nbm&#95;get&#95;as&#95;of&#95;dates\" on this server.<P>\nReference&#32;&#35;18&#46;a9a03b17&#46;1796683906&#46;2723262b\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#4",
-      "seconds": 0.08
+      "sample": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;broadbandmap&#46;fcc&#46;gov&#47;nbm&#47;map&#47;api&#47;national&#95;map&#95;process&#47;nbm&#95;get&#95;as&#95;of&#95;dates\" on this server.<P>\nReference&#32;&#35;18&#46;cf37cb17&#46;1797316679&#46;b7d7aa6\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47",
+      "seconds": 0.06
     },
     {
       "name": "fcc_geo_block",
       "url": "https://geo.fcc.gov/api/census/area?lat=39.7392&lon=-104.9903&censusYear=2020&format=json",
-      "status": 403,
-      "error": "HTTPError 403",
-      "sample": "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;geo&#46;fcc&#46;gov&#47;api&#47;census&#47;area&#63;\" on this server.<P>\nReference&#32;&#35;18&#46;c7bd7768&#46;1796683906&#46;1ceecc3c\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;c7bd7768&#46;1796683906&#46;1ceecc3c</P>\n</BODY>\n</HTML>\n",
-      "seconds": 0.15
+      "status": 206,
+      "content_type": "application/json; charset=utf-8",
+      "content_range": "bytes 0-342/343",
+      "bytes_read": 343,
+      "sample": "\u001f\ufffd\b\u0000\u0000\u0000\u0000\u0000\u0000\u0003\ufffdMk\ufffd0\f\ufffd\ufffd\ufffd\ufffd\ufffd+\ufffd\ufffd\ufffdIn^V\ufffd\u000eae\ufffd\ufffd\u0018\ufffd8\ufffd7\u02928\ufffdl\ufffd\ufffd\ufffd\ufffdn\ufffd\ufffd\ufffd.;\ufffd\u0010\ufffd#\u026f$\ufffd9\ufffd\ufffdn\ufffd\u001e\ufffd\u0003\ufffd\ufffd\u000e\u0011Of\"\ufffd\fJ[Cr\u001b\ufffd\ufffd\ufffd1\n\u0006\ufffd\ufffd\ufffd\ufffd{1\ufffd\ufffd\u00048r\ufffd#\ufffd\ufffdtC\ufffdw\ufffd\ufffd\u001e /m\ufffdy\ufffd5\ufffd\ufffd\u0011\ufffd\u0000\ufffd\n\ufffd\ufffd\u0018\u0018\ufffd\ufffd\ufffd\ufffdQ1\ufffd\ufffd!\ufffd\")%\ufffd\ufffd\ufffd\ufffd\ufffdG%][SO;\ufffd\ufffd\u05d5&\ufffd\ufffd\ufffd\ufffd\fE\ufffdM\ufffd7\ufffdM\ua0d4\ufffdz\u075b\u02d5s\ufffd\ufffd[W\ufffd>\ufffd#\ufffd@jK\ufffd\ufffdu3\ufffd\u0015\u001a\ufffdl\ufffd\ufffd\t2\ufffd\u0015=\n\ufffdlI{\ufffd\n\ufffd\t\ufffd\ufffd*\ufffdn\ufffd\ufffd\ufffd\ufffdT\ufffd\ufffd\u0016\ufffd\ufffd4S\u0018\ufffd\ufffd\ufffd~'\ufffd\ufffd\u0007\u0110p\ufffd\ufffd\b\u001fW\ufffd)[y\ufffdl\ufffdP\b\ufffd^*[*\u4730\ufffd\ufffd\u0005e\ufffdSn=>\u0013z\ufffd\ufffd)\u001c.RDI\ufffd\ufffd\ufffd\"\ufffd!\ufffd\ufffd\u0017\ufffd\ufffd\ufffd\ufffd\ufffd@\ufffdOV\ufffdf\u0011\u001f\ufffd\ufffd\ufffd'\u0018\ufffd\b\ufffd\ufffd[\ufffdG+\ufffd\ufffdo\ufffd\u0002\u000b]`\u0003\u0000\u0000",
+      "seconds": 10.48
     },
     {
       "name": "fcc_opendata_477",
@@ -32,9 +34,9 @@
       "status": 200,
       "content_type": "application/json;charset=utf-8",
       "content_range": null,
-      "bytes_read": 347,
-      "sample": "[{\"logrecno\":\"1\",\"provider_id\":\"69543\",\"frn\":\"0003723152\",\"providername\":\"Broken Bow TV Cable\",\"dbaname\":\"Broken Bow Cable\",\"holdingcompanyname\":\"Broken Bow TV Cable\",\"hoconum\":\"130168\",\"hocofinal\":\"Broken Bow TV Cable\",\"stateabbr\":\"OK\",\"blockcode\":\"400890987001002\",\"techcode\":\"42\",\"consumer\":\"1\",\"maxaddown\":\"6\",\"maxadup\":\"1.5\",\"business\":\"1\"}]\n",
-      "seconds": 0.49
+      "bytes_read": 418,
+      "sample": "[{\"logrecno\":\"111663\",\"provider_id\":\"69564\",\"frn\":\"0003576352\",\"providername\":\"Frontier Communications Corporation\",\"dbaname\":\"Frontier Communications Corporation\",\"holdingcompanyname\":\"Frontier Communications Corporation\",\"hoconum\":\"130258\",\"hocofinal\":\"Frontier Communications Corporation\",\"stateabbr\":\"MN\",\"blockcode\":\"270990013003096\",\"techcode\":\"12\",\"consumer\":\"1\",\"maxaddown\":\"70\",\"maxadup\":\"3\"",
+      "seconds": 0.37
     },
     {
       "name": "census_gazetteer_places",
@@ -44,7 +46,7 @@
       "content_range": "bytes 0-2047/1221402",
       "bytes_read": 2048,
       "sample": "PK\u0003\u0004\u0014\u0000\u0000\u0000\b\u0000\ts\u0015Y$\ufffd.\ufffdN\ufffd\u0012\u0000\ufffd+c\u0000\u001b\u0000\u001c\u00002024_Gaz_place_national.txtUT\t\u0000\u0003\ufffd0\ufffdf\ufffd\r\ufffdfux\u000b\u0000\u0001\u0004y\u0003\u0000\u0000\u0004j-\u0000\u0000\ufffd]\ufffdr\u001cGr}n\u007f\u0005~@\u001du\ufffd\ufffdG\u0010\u042e\u0015AQ\ufffd\ufffd\r?:\u0006\ufffd\ufffd\ufffd\ufffd`\ufffd13\ufffd\ufffd\ufffdz\ufffdS\ufffdF7 \ufffdm\ufffd\ufffd\ufffd\u0014 \u00050\ufffdt\ufffd\ufffd\ufffd\ufffd\u031a\u007f|\ufffd\ufffd\ufffd\ufffd\ufffd\u001f\u007f\ufffd\ufffdv\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd_n\u007f\u001c>]\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u007f|\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdO\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdo\ufffd\ufffd\ufffd\u007f\ufffd\ufffdS\ufffd\ufffd\ufffd\ufffdO\ufffd~\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd/\ufffd\ufffd~\ufffd\ufffd\ufffd\ufffd\u07ee?\u000eJ+\ufffd\u001a\ufffd\ufffd\u0244\ufffd\ufffd\ufffd\ufffd\ufffdasus\ufffd\ufffd\ufffd\ufffd\ufffdy\ufffd18e\ufffd`\ufffdIn0\ufffdH\u001a\u0528\ufffd\u001d\ufffd\u001d\ufffd\ufffd`\ufffd\ufffdC\ufffd7Q\u0019\ufffd\ufffd?\ufffd\ufffd\r\ufffd8\u0000\ufffd\ufffd*\ufffd\u0000\ufffdn\ufffdm\ufffd\ufffdo\ufffd\ufffdw\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u0000\ufffd[\ufffd\ufffd\n\ufffd\u0320\ufffd\ufffd\ufffd\u0012\u000f~c\ufffd\u80cb*d<\u018b6\ufffd\u0013\u0010\u0017T\u0005\u0012\ufffdp\ufffd\ufffdy>\ufffdE\u0012b\ufffdhp\n\ufffd)<\ufffd`\ufffdh\ufffd\u0007\u0012\ufffd\ufffd'\u0013\ufffd\ufffd\ufffd\ufffd\u000f)\ufffd\u00125\u000e\ufffd\u0013\ufffd",
-      "seconds": 0.07
+      "seconds": 0.14
     },
     {
       "name": "census_zcta_place_xwalk",
@@ -54,18 +56,18 @@
       "content_range": "bytes 0-2047/9811563",
       "bytes_read": 2048,
       "sample": "\ufeffOID_ZCTA5_20|GEOID_ZCTA5_20|NAMELSAD_ZCTA5_20|AREALAND_ZCTA5_20|AREAWATER_ZCTA5_20|MTFCC_ZCTA5_20|CLASSFP_ZCTA5_20|FUNCSTAT_ZCTA5_20|OID_PLACE_20|GEOID_PLACE_20|NAMELSAD_PLACE_20|AREALAND_PLACE_20|AREAWATER_PLACE_20|MTFCC_PLACE_20|CLASSFP_PLACE_20|FUNCSTAT_PLACE_20|AREALAND_PART|AREAWATER_PART\n||||||||27890103022968|0101852|Anniston city|118685613|180468|G4110|C1|A|9974104|35266\n||||||||2789054",
-      "seconds": 0.04
+      "seconds": 0.22
     }
   ],
   "reachable": [
+    "fcc_geo_block",
     "fcc_opendata_477",
     "census_gazetteer_places",
     "census_zcta_place_xwalk"
   ],
   "blocked": [
     "fcc_bdc_filings",
-    "fcc_bdc_asof",
-    "fcc_geo_block"
+    "fcc_bdc_asof"
   ],
   "fcc_manifest": {
     "skipped": "filings endpoint unreachable"
